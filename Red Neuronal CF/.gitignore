@@ -1,0 +1,10 @@
+.venv.red.tempcf/
+.venv.red.tempcf
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+*.log
+.DS_Store
